@@ -40,11 +40,11 @@ export interface SiteContent {
 }
 
 export const site: SiteContent = {
-  name: "Bisaya Consultings",
-  headline: "Bisaya Consultings and consulting that fits your business",
-  tagline: "Web development, custom software, and expert IT consulting.",
+  name: "National Consultings",
+  headline: "National Consultings, giving you the nation.",
+  tagline: "History, Heritage, and Home.",
   intro:
-    "We help teams ship the right software. Browse our catalog to see what we " +
+    "We help students and educators explore history. Browse our catalog to see what we " +
     "offer, then send us a demo request, a quote request, or a general inquiry. " +
     "No account needed to get in touch.",
   catalogCtaLabel: "Browse the catalog",
